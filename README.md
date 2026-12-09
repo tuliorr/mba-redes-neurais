@@ -76,9 +76,6 @@ No AVA, envie **um único notebook final** até domingo, **13/12/2026, às 23h59
 
 O miniprojeto e as demonstrações usam os CSVs em `dados/brutos/`. Em um clone novo, baixe o ZIP da [publicação da Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) e extraia `olist_orders_dataset.csv` e `olist_order_items_dataset.csv` diretamente nessa pasta.
 
-## Demonstrações das aulas 04 a 07
+## Aula 04 · Otimização
 
-- [Aula 04 · Otimização](aula04/aula04.ipynb)
-- [Aula 05 · Regularização](aula05/aula05.ipynb)
-- [Aula 06 · Arquitetura](aula06/aula06.ipynb)
-- [Aula 07 · Diagnóstico](aula07/aula07.ipynb)
+- [Notebook da aula](aula04/aula04.ipynb)
