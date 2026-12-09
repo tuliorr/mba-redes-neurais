@@ -54,21 +54,31 @@ print(torch.cuda.is_available())
 
 Com CUDA disponível, o TensorFlow lista pelo menos uma GPU e o PyTorch imprime `True`.
 
-Os exemplos das aulas 01 e 02 usam CPU e dados definidos nas próprias células. As duas atividades são individuais. Preencha o nome e a matrícula no notebook.
+Os exemplos das aulas 01 e 02 usam CPU e dados definidos nas próprias células. São aulas preparatórias.
+
+## Miniprojeto individual da Olist
+
+Abra o [miniprojeto](miniprojeto.ipynb) na raiz deste repositório. Ele é a única avaliação da disciplina e reúne cinco seções cumulativas, das aulas 3 a 7, valendo 2,0 pontos cada. Você pode usar TensorFlow/Keras ou PyTorch em todo o trabalho.
+
+No AVA, envie **um único notebook final** até domingo, **13/12/2026, às 23h59 (Fortaleza)**, com nome, matrícula, as cinco seções executadas, saídas e conclusões.
 
 ## Aula 01 · Fundamentos e propagação direta
 
 - [Notebook da aula](aula01/aula01.ipynb). Leituras dos sensores em pandas, perceptron em NumPy e scikit-learn, e XOR em NumPy e TensorFlow/Keras.
-- [Atividade](aula01/atividade01.ipynb). Código base para implementar OR e AND e comparar as saídas com ReLU e os erros em NumPy e Keras.
 
 ## Aula 02 · Aprendizagem e retropropagação
 
 - [Notebook da aula](aula02/aula02.ipynb). Propagação direta, entropia cruzada binária, retropropagação em NumPy, conferência com `tf.GradientTape` e um passo de SGD com Keras.
-- [Atividade](aula02/atividade02.ipynb). Código base para calcular e comparar gradientes e medir o efeito de um passo de SGD sobre a perda.
 
 ## Aula 03 · Treinamento de uma MLP
 
 - [Notebook da aula](aula03/aula03.ipynb). Treinamento da mesma rede em NumPy, TensorFlow/Keras e PyTorch com dados da Olist, curvas de perda, Average Precision e recuperação dos pesos para inferência.
-- [Atividade](aula03/atividade03.ipynb). Trabalho individual sobre preparação dos dados, treinamento e comparação de modelos. A célula inicial abre as tabelas. Preencha o nome e a matrícula no notebook.
 
-Os dois notebooks leem os CSVs em `dados/brutos/`. Em um clone novo, baixe o ZIP da [publicação da Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) e extraia `olist_orders_dataset.csv`, `olist_order_items_dataset.csv` e `olist_customers_dataset.csv` diretamente nessa pasta.
+O miniprojeto e as demonstrações usam os CSVs em `dados/brutos/`. Em um clone novo, baixe o ZIP da [publicação da Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) e extraia `olist_orders_dataset.csv` e `olist_order_items_dataset.csv` diretamente nessa pasta.
+
+## Demonstrações das aulas 04 a 07
+
+- [Aula 04 · Otimização](aula04/aula04.ipynb)
+- [Aula 05 · Regularização](aula05/aula05.ipynb)
+- [Aula 06 · Arquitetura](aula06/aula06.ipynb)
+- [Aula 07 · Diagnóstico](aula07/aula07.ipynb)
